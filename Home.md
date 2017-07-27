@@ -1,4 +1,4 @@
-# The PADME-Experiment/LE_team_analysis repository
+# The PADME-Exp/LE_team_analysis repository
 
 Welcome to the LE_team_analysis wiki!
 
